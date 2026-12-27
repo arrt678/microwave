@@ -1,0 +1,14 @@
+modLoader="javafml"
+loaderVersion="[52,)"
+license="All Rights Reserved"
+[[mods]]
+modId="microwave"
+version="0.2.1"
+displayName="Microwave Ultra Optimizer"
+description="Performance profiles for weak computers."
+[[dependencies.microwave]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="CLIENT"
